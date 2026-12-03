@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump pre-commit hooks. PR [#689](https://github.com/fastapi/asyncer/pull/689) by [@pr-submit[bot]](https://github.com/apps/pr-submit).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#685](https://github.com/fastapi/asyncer/pull/685) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 👷 Limit the full test matrix to Python 3.15. PR [#684](https://github.com/fastapi/asyncer/pull/684) by [@tiangolo](https://github.com/tiangolo).
 
