@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group with 3 updates. PR [#686](https://github.com/fastapi/asyncer/pull/686) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump anyio from 4.15.1 to 4.16.0. PR [#688](https://github.com/fastapi/asyncer/pull/688) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump pre-commit hooks. PR [#689](https://github.com/fastapi/asyncer/pull/689) by [@pr-submit[bot]](https://github.com/apps/pr-submit).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#685](https://github.com/fastapi/asyncer/pull/685) by [@YuriiMotov](https://github.com/YuriiMotov).
