@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔧 Publish coverage reports with Artifact Viewer. PR [#692](https://github.com/fastapi/asyncer/pull/692) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the python-packages group with 15 updates. PR [#687](https://github.com/fastapi/asyncer/pull/687) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group with 3 updates. PR [#686](https://github.com/fastapi/asyncer/pull/686) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump anyio from 4.15.1 to 4.16.0. PR [#688](https://github.com/fastapi/asyncer/pull/688) by [@dependabot[bot]](https://github.com/apps/dependabot).
