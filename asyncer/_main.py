@@ -184,7 +184,9 @@ def create_task_group() -> "TaskGroup":
     class ExtendedTaskGroup(LibTaskGroup, TaskGroup):  # type: ignore[valid-type, misc]
         pass
 
-    return ExtendedTaskGroup()
+    # The AnyIO backend class is only known at runtime. It implements the abstract
+    # methods, but ty cannot see those implementations.
+    return ExtendedTaskGroup()  # ty: ignore[abstract-class-instantiation]
 
 
 def runnify(
