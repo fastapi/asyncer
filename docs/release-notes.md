@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#693](https://github.com/fastapi/asyncer/pull/693) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆️ Bump ty to 1.0.0 and resolve typing issues. PR [#691](https://github.com/fastapi/asyncer/pull/691) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔧 Publish coverage reports with Artifact Viewer. PR [#692](https://github.com/fastapi/asyncer/pull/692) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the python-packages group with 15 updates. PR [#687](https://github.com/fastapi/asyncer/pull/687) by [@dependabot[bot]](https://github.com/apps/dependabot).
