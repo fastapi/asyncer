@@ -10,10 +10,11 @@
     --color-bg: #252a33;
     --color-text: #eee;
     --color-text-subtle: #a2a2a2;
+    --color-code-button: #aebbff;
 }
 
 [data-termynal] {
-    width: 750px;
+    width: 100%;
     max-width: 100%;
     background: var(--color-bg);
     color: var(--color-text);
@@ -60,13 +61,30 @@ button[data-terminal-control] {
     text-align: right;
     display: block;
     width: 100%;
-    color: #aebbff;
+    color: var(--color-code-button);
     border: 0;
     background: transparent;
     font: inherit;
 }
 
 button[data-terminal-control]:hover {
+    color: var(--color-text);
+}
+
+.termy .md-code__nav {
+    background-color: transparent;
+}
+
+.termy .md-code__button {
+    color: color-mix(in srgb, var(--color-code-button) 20%, transparent);
+}
+
+.termy pre:hover .md-code__button {
+    color: var(--color-code-button);
+}
+
+.termy pre .md-code__button:hover,
+.termy pre .md-code__button:focus-visible {
     color: var(--color-text);
 }
 
